@@ -47,7 +47,7 @@ bookingSchema.pre(/^find/, function(next)){
          select:" maximumGuest images propertyName address"
         }
     ));
-    next();
+     next();
 }
 
 const Booking = mongoose.model("Booking", bookingSchema);
