@@ -1,6 +1,8 @@
 import mongoose from "mongoose";
 import {Property} from "./propertyModel.js";
 import { populate } from "dotenv";
+
+import {User} from "./userModel.js";
 const bookingSchema = new mongoose.Schema({
     property: {
         type: mongoose.Schema.ObjectId,

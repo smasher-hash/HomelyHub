@@ -122,6 +122,6 @@ userSchema.methods.createPasswordResetToken= function(){
     return resetToken;
 }
 
-const user = mongoose.model("user", userSchema);
-export{user};
+const User = mongoose.models.user||mongoose.model("user", userSchema);
+export{User};
 

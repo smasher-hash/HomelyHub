@@ -1,0 +1,17 @@
+//react
+
+components= small small different parts used to make UI and it is reusable.(building blocks)
+
+state= keep track of dynamic information that can change
+
+props=passing information to the components. (from parent to child)
+
+virtual dom= blueprint of ui that react uses to update and render changes.
+
+interactivty= response to the action and updating the interface easily.
+
+javascript library ,developed by facebook in 2013 
+
+single page application does not relaod whole.
+
+groq ai make communication to api

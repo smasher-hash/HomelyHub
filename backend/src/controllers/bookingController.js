@@ -47,7 +47,7 @@ const verifyPayment = async(req,res)=>{
 
         // tell property those dates are taken
 
-        const updateProperty = await property.findByIdAndUpdate(
+        const updateProperty = await Property.findByIdAndUpdate(
             bookingDetails.propertyId,{
                 $push:{
                     currentBookings:{
