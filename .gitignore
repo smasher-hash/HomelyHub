@@ -5,3 +5,5 @@ backend/.env
 # Dependencies
 backend/node_modules/
 node_modules/
+
+Frontend/.env
